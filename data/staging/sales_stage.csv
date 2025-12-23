@@ -1,0 +1,4 @@
+order_id,product,price,quantity,total_amount
+1,Keyboard,50,2,100
+2,Mouse,25,1,25
+3,Monitor,200,1,200

@@ -1,0 +1,99 @@
+2025-12-22 19:57:04,613 | INFO | main | ETL pipeline started
+2025-12-22 19:57:04,613 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-22 19:57:04,614 | INFO | extract | Extracted 3 rows
+2025-12-22 19:57:04,614 | INFO | transform | Starting transformation
+2025-12-22 19:57:04,615 | INFO | transform | Transformation complete
+2025-12-22 19:57:04,615 | INFO | load | Connecting to Postgres
+2025-12-22 19:57:04,630 | INFO | load | Loading data into table: sales
+2025-12-22 19:57:04,662 | INFO | load | Load completed
+2025-12-22 19:57:04,662 | INFO | main | ETL pipeline completed successfully
+2025-12-22 20:28:26,184 | INFO | main | ETL pipeline started
+2025-12-22 20:28:26,184 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-22 20:28:26,186 | INFO | extract | Extracted 3 rows
+2025-12-22 20:28:26,186 | INFO | transform | Starting transformation
+2025-12-22 20:28:26,187 | INFO | transform | Transformation complete
+2025-12-22 20:28:26,187 | INFO | load | Connecting to Postgres
+2025-12-22 20:28:26,201 | INFO | load | Loading data into table: sales
+2025-12-22 20:28:26,229 | INFO | load | Load completed
+2025-12-22 20:28:26,229 | INFO | main | ETL pipeline completed successfully
+2025-12-22 20:33:35,499 | INFO | main | ETL pipeline started
+2025-12-22 20:33:35,500 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-22 20:33:35,501 | INFO | extract | Extracted 3 rows
+2025-12-22 20:33:35,501 | INFO | transform | Starting transformation
+2025-12-22 20:33:35,502 | INFO | transform | Transformation complete
+2025-12-22 20:33:35,502 | INFO | load | Connecting to Postgres
+2025-12-22 20:33:35,516 | INFO | load | Loading data into table: sales
+2025-12-22 20:33:35,548 | INFO | load | Load completed
+2025-12-22 20:33:35,548 | INFO | main | ETL pipeline completed successfully
+2025-12-22 20:35:26,006 | INFO | main | ETL pipeline started
+2025-12-22 20:35:26,006 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-22 20:35:26,007 | INFO | extract | Extracted 3 rows
+2025-12-22 20:35:26,007 | INFO | transform | Starting transformation
+2025-12-22 20:35:26,008 | INFO | transform | Transformation complete
+2025-12-22 20:35:26,008 | INFO | load | Connecting to Postgres
+2025-12-22 20:35:26,021 | INFO | load | Loading data into table: sales
+2025-12-22 20:35:26,052 | INFO | load | Load completed
+2025-12-22 20:35:26,052 | INFO | main | ETL pipeline completed successfully
+2025-12-22 20:40:00,465 | INFO | main | ETL pipeline started
+2025-12-22 20:40:00,465 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-22 20:40:00,467 | INFO | extract | Extracted 3 rows
+2025-12-22 20:40:00,467 | INFO | transform | Starting transformation
+2025-12-22 20:40:00,467 | INFO | transform | Transformation complete
+2025-12-22 20:40:00,467 | INFO | load | Connecting to Postgres
+2025-12-22 20:40:00,484 | INFO | load | Loading data into table: sales
+2025-12-22 20:40:00,514 | INFO | load | Load completed
+2025-12-22 20:40:00,514 | INFO | main | ETL pipeline completed successfully
+2025-12-22 20:41:15,764 | INFO | main | ETL pipeline started
+2025-12-22 20:41:15,764 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-22 20:41:15,766 | INFO | extract | Extracted 3 rows
+2025-12-22 20:41:15,766 | INFO | transform | Starting transformation
+2025-12-22 20:41:15,766 | INFO | transform | Transformation complete
+2025-12-22 20:41:15,766 | INFO | load | Connecting to Postgres
+2025-12-22 20:41:15,780 | INFO | load | Loading data into table: sales
+2025-12-22 20:41:15,809 | INFO | load | Load completed
+2025-12-22 20:41:15,809 | INFO | main | ETL pipeline completed successfully
+2025-12-23 02:27:05,343 | INFO | main | ETL pipeline started
+2025-12-23 02:27:05,343 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-23 02:27:05,345 | INFO | extract | Extracted 3 rows
+2025-12-23 02:27:05,345 | INFO | transform | Starting transformation
+2025-12-23 02:27:05,346 | INFO | transform | Transformation complete
+2025-12-23 02:27:05,346 | INFO | load | Connecting to Postgres
+2025-12-23 02:27:05,361 | INFO | load | Loading data into table: sales
+2025-12-23 02:27:05,393 | INFO | load | Load completed
+2025-12-23 02:27:05,393 | INFO | main | ETL pipeline completed successfully
+2025-12-23 02:29:04,196 | INFO | main | ETL pipeline started
+2025-12-23 02:29:04,196 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-23 02:29:04,198 | INFO | extract | Extracted 3 rows
+2025-12-23 02:29:04,198 | INFO | transform | Starting transformation
+2025-12-23 02:29:04,198 | INFO | transform | Transformation complete
+2025-12-23 02:29:04,198 | INFO | load | Connecting to Postgres
+2025-12-23 02:29:04,213 | INFO | load | Loading data into table: sales
+2025-12-23 02:29:04,244 | INFO | load | Load completed
+2025-12-23 02:29:04,244 | INFO | main | ETL pipeline completed successfully
+2025-12-23 02:32:43,276 | INFO | main | ETL pipeline started
+2025-12-23 02:32:43,277 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-23 02:32:43,278 | INFO | extract | Extracted 3 rows
+2025-12-23 02:32:43,278 | INFO | transform | Starting transformation
+2025-12-23 02:32:43,278 | INFO | transform | Transformation complete
+2025-12-23 02:32:43,279 | INFO | load | Connecting to Postgres
+2025-12-23 02:32:43,293 | INFO | load | Loading data into table: sales
+2025-12-23 02:32:43,322 | INFO | load | Load completed
+2025-12-23 02:32:43,322 | INFO | main | ETL pipeline completed successfully
+2025-12-23 02:37:04,155 | INFO | main | ETL pipeline started
+2025-12-23 02:37:04,155 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-23 02:37:04,157 | INFO | extract | Extracted 3 rows
+2025-12-23 02:37:04,157 | INFO | transform | Starting transformation
+2025-12-23 02:37:04,157 | INFO | transform | Transformation complete
+2025-12-23 02:37:04,157 | INFO | load | Connecting to Postgres
+2025-12-23 02:37:04,172 | INFO | load | Loading data into table: sales
+2025-12-23 02:37:04,202 | INFO | load | Load completed
+2025-12-23 02:37:04,202 | INFO | main | ETL pipeline completed successfully
+2025-12-23 02:41:15,932 | INFO | main | ETL pipeline started
+2025-12-23 02:41:15,932 | INFO | extract | Reading data from data/raw/sales.csv
+2025-12-23 02:41:15,934 | INFO | extract | Extracted 3 rows
+2025-12-23 02:41:15,934 | INFO | transform | Starting transformation
+2025-12-23 02:41:15,935 | INFO | transform | Transformation complete
+2025-12-23 02:41:15,935 | INFO | load | Connecting to Postgres
+2025-12-23 02:41:15,950 | INFO | load | Loading data into table: sales
+2025-12-23 02:41:15,984 | INFO | load | Load completed
+2025-12-23 02:41:15,984 | INFO | main | ETL pipeline completed successfully
